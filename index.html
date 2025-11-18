@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculater</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="toggleBtn">
+ <i class="fa-solid fa-moon" id="icon"></i>
+</button>
+
+  <div class="box" id="calculate">
+      <div>
+        <input type="text" id="numberinput" name="text">
+      </div>  
+      <table>
+      <tr>
+        <td><button class="btn" onclick="clearAll()">C</button></td>
+        <td><button class="btn" onclick="opretorclick('/')">/</button></td>
+        <td><button class="btn" onclick="opretorclick('*')">*</button></td>
+        <td><button class="btn" onclick="numberclick('-')">-</button></td>
+      </tr>
+      <tr>
+        <td><button class="num" onclick="numberclick('7')">7</button></td>
+        <td><button class="num" onclick="numberclick('8')">8</button></td>
+        <td><button class="num" onclick="numberclick('9')">9</button></td>
+        <td><button class="btn" onclick="opretorclick('+')">+</button></td>
+      </tr>
+      <tr>
+        <td><button class="num" onclick="numberclick('4')">4</button></td>
+        <td><button class="num" onclick="numberclick('5')">5</button></td>
+        <td><button class="num" onclick="numberclick('6')">6</button></td>
+        <td><button class="btn" id="result" onclick="getresult()">=</button></td>
+
+      </tr>
+      <tr>
+        <td><button class="num" onclick="numberclick('1')">1</button></td>
+        <td><button class="num" onclick="numberclick('2')">2</button></td>
+        <td><button class="num" onclick="numberclick('3')">3</button></td>
+        <td><button class="num" onclick="numberclick('0')">0</button></td>
+      </tr>
+      <tr>
+  <td><button class="num" onclick="numberclick('.')">.</button></td>
+      </tr>
+      </table>
+  </div>
+    <script src="app.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</body>
+</html>
